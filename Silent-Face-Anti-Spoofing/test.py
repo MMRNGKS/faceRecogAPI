@@ -29,10 +29,12 @@ def test(image_data, model_dir, device_id):
 
     # Check if the image array is empty
     if len(image_array) == 0:
-        return {"error": "Empty image buffer"}
+        raise ValueError("Empty image buffer")
 
     # Decode the image array
     image = cv2.imdecode(image_array, cv2.IMREAD_COLOR)
+    if image is None:
+        raise ValueError("Could not decode image")
 
     image_bbox = model_test.get_bbox(image)
     prediction = np.zeros((1, 3))

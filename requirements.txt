@@ -1,4 +1,4 @@
-# Requires Python 3.12 (main.py uses imghdr, removed in 3.13).
+# Tested on Python 3.12.
 # opencv-python stays on 4.x: OpenCV 5 removed cv2.dnn.readNetFromCaffe, used by the face detector.
 # setuptools stays on 80.x: face_recognition_models imports pkg_resources, removed in setuptools 81.
 #   Its open advisories (PYSEC-2026-3447, GHSA-xmj3-9gf7-h52w) only affect building/installing packages, not the running app.
