@@ -1,0 +1,5 @@
+# Firebase / Google service account keys
+*firebase-adminsdk*.json
+serviceAccountKey*.json
+.env
+__pycache__/
